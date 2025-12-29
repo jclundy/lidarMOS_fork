@@ -7,9 +7,9 @@
 # the root of raw LiDAR scans
 scan_root: 'data'
 # the root of mos predictions
-mos_pred_root: 'data/predictions_salsanext_residual_1_valid'
+mos_pred_root: 'logs'
 # the root of semantic predictions
-semantic_pred_root: 'data/predictions_salsanext_sem_valid'
+semantic_pred_root: 'data/predictions_salsanext_sem_valid' #not used by scan_cleaner.py
 
 # Outputs
 split: valid  # choose from (train, valid, test)

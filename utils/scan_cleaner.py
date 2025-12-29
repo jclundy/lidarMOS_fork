@@ -33,7 +33,11 @@ if __name__ == '__main__':
   
   # specify the split
   split = config['split']
-  data_yaml = yaml.load(open('config/semantic-kitti-mos.yaml'))
+  if yaml.__version__ >= '5.1':
+    data_yaml = yaml.load(open('config/semantic-kitti-mos.yaml'),  Loader=yaml.FullLoader)
+  else:
+    data_yaml = yaml.load(open('config/semantic-kitti-mos.yaml'))
+  
   
   # create output folder
   seqs = []
